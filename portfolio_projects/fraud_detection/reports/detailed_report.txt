@@ -1,0 +1,31 @@
+
+RAPPORT DÉTAILLÉ DE DÉTECTION DE FRAUDES
+======================================================================
+
+Dataset:
+  - Total de transactions: 5000
+  - Transactions frauduleuses: 250 (5.00%)
+  - Transactions légitimes: 4750 (95.00%)
+
+Isolation Forest:
+  - Précision: 0.8696
+  - Rappel: 0.9677
+  - F1-Score: 0.9160
+  - Fraudes détectées: 69
+  - Faux positifs: 9 (coût élevé)
+  - Faux négatifs: 2 (fraudes manquées)
+
+Régression Logistique:
+  - Précision: 1.0000
+  - Rappel: 1.0000
+  - F1-Score: 1.0000
+  - ROC-AUC: 1.0000
+  - Fraudes détectées: 62
+  - Faux positifs: 0 (coût élevé)
+  - Faux négatifs: 0 (fraudes manquées)
+
+Recommandations:
+  - La régression logistique offre un meilleur équilibre entre précision et rappel
+  - Pour minimiser les fraudes manquées: privilégier le rappel élevé
+  - Pour réduire les faux positifs: ajuster le seuil de décision
+  - Importance des variables: montant, ratio et vélocité sont des indicateurs clés

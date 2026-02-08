@@ -1,0 +1,3 @@
+Modèle,Précision,Rappel,F1-Score,Faux Positifs,Faux Négatifs
+Isolation Forest,0.8695652173913043,0.967741935483871,0.9160305343511451,9,2
+Régression Logistique,1.0,1.0,1.0,0,0

@@ -1,0 +1,14 @@
+province,population,diabetes_prevalence,median_income,obesity_rate,physical_activity,healthcare_access,urban_percentage,age_65_plus,education_university,diabetes_cases,income_category,obesity_category,health_index
+Alberta,4428247,8.2,78700,28.5,54.2,8.2,83.1,13.2,32.1,363116,Faible,Modéré,65.91
+Colombie-Britannique,5145851,7.8,81200,24.8,61.5,8.8,86.2,18.3,35.8,401376,Faible,Faible,70.81
+Manitoba,1379584,9.1,72500,30.2,48.3,7.5,72.1,16.8,27.4,125542,Faible,Modéré,61.32999999999999
+Nouveau-Brunswick,781315,9.4,69800,32.1,45.8,7.2,53.6,21.3,26.9,73443,Faible,Élevé,59.11
+Terre-Neuve-et-Labrador,520438,10.2,68400,35.6,43.2,6.8,58.3,20.6,24.1,53084,Faible,Élevé,55.68000000000001
+Nouvelle-Écosse,979449,9.8,71300,31.2,47.1,7.6,61.2,20.9,28.3,95986,Faible,Modéré,60.17
+Ontario,14734014,8.9,85100,27.9,52.8,8.5,87.3,16.7,34.2,1311327,Moyen,Faible,65.57
+Île-du-Prince-Édouard,159625,9.6,70300,29.8,50.2,7.8,50.8,19.9,28.7,15324,Faible,Modéré,62.12
+Québec,8574571,7.9,77200,25.4,55.6,8.3,80.7,19.5,31.8,677391,Faible,Faible,67.76
+Saskatchewan,1178657,8.7,75400,30.8,49.7,7.9,65.9,16.2,28.9,102543,Faible,Modéré,62.769999999999996
+Territoires du Nord-Ouest,45074,7.2,110200,26.1,58.3,7.1,50.2,8.9,36.5,3245,Élevé,Faible,66.66
+Nunavut,39589,6.8,92300,29.4,52.1,6.5,32.1,4.2,28.2,2692,Moyen,Modéré,63.01
+Yukon,42052,7.5,96700,27.3,63.2,7.4,70.4,12.8,35.1,3153,Élevé,Faible,68.07

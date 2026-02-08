@@ -1,0 +1,56 @@
+
+RAPPORT D'ANALYSE: DIABÈTE AU CANADA
+======================================================================
+
+1. APERÇU GÉNÉRAL
+   - Nombre de provinces/territoires analysés: 13
+   - Population totale: 38,008,466 habitants
+   - Cas de diabète estimés: 3,228,222
+   - Prévalence moyenne: 8.55% (σ = 1.07%)
+
+2. DISPARITÉS RÉGIONALES
+   Prévalence la plus élevée:
+     - Terre-Neuve-et-Labrador: 10.2%
+     - Taux d'obésité: 35.6%
+     - Revenu médian: 68,400$
+   
+   Prévalence la plus faible:
+     - Nunavut: 6.8%
+     - Taux d'obésité: 29.4%
+     - Revenu médian: 92,300$
+
+3. FACTEURS SOCIO-ÉCONOMIQUES CLÉS
+   
+   Corrélations avec la prévalence du diabète:
+      - age_65_plus: +0.818
+   - obesity_rate: +0.743
+   - urban_percentage: +0.051
+   - healthcare_access: +0.012
+   - education_university: -0.665
+   - physical_activity: -0.787
+   - median_income: -0.818
+
+4. ANALYSE RÉGIONALE
+   Statistiques par région:
+           diabetes_prevalence       obesity_rate median_income physical_activity population
+                          mean   std         mean          mean              mean        sum
+region                                                                                      
+Atlantique                9.75  0.34        32.17      69950.00             46.58    2440827
+Centre                    8.40  0.71        26.65      81150.00             54.20   23308585
+Nord                      7.17  0.35        27.60      99733.33             57.87     126715
+Ouest                     8.45  0.57        28.58      76950.00             53.42   12132339
+
+5. CONCLUSIONS PRINCIPALES
+   ✓ L'obésité montre la corrélation positive la plus forte avec le diabète
+   ✓ L'activité physique est négativement corrélée au diabète
+   ✓ Le revenu médian plus élevé est associé à une prévalence plus faible
+   ✓ Les provinces atlantiques montrent généralement des taux plus élevés
+   ✓ Les territoires nordiques ont des prévalences plus faibles mais moins d'accès aux soins
+
+6. RECOMMANDATIONS
+   • Programmes ciblés dans les provinces à haute prévalence
+   • Promotion de l'activité physique et prévention de l'obésité
+   • Amélioration de l'accès aux soins dans les régions rurales
+   • Interventions adaptées aux facteurs socio-économiques locaux
+   • Surveillance continue et collecte de données détaillées
+

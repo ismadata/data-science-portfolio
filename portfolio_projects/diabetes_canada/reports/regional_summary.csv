@@ -1,0 +1,5 @@
+region,diabetes_prevalence,obesity_rate,physical_activity,median_income,population,diabetes_cases
+Atlantique,9.75,32.17,46.58,69950.0,2440827,237837
+Centre,8.4,26.65,54.2,81150.0,23308585,1988718
+Nord,7.17,27.6,57.87,99733.33,126715,9090
+Ouest,8.45,28.58,53.42,76950.0,12132339,992577

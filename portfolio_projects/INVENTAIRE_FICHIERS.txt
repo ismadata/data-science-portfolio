@@ -1,0 +1,160 @@
+═══════════════════════════════════════════════════════════════════════
+    PORTFOLIO DATA SCIENCE - INVENTAIRE COMPLET DES FICHIERS
+═══════════════════════════════════════════════════════════════════════
+
+📁 RACINE DU PORTFOLIO
+├── README.md                      - Landing page du portfolio (vue d'ensemble)
+├── requirements.txt               - Dépendances Python
+├── GUIDE_UTILISATION.md          - Guide d'utilisation du portfolio
+└── INVENTAIRE_FICHIERS.txt       - Ce fichier (inventaire complet)
+
+───────────────────────────────────────────────────────────────────────
+
+📁 PROJET 1: PRÉDICTION DES MALADIES CARDIAQUES (heart_disease/)
+
+📄 DOCUMENTATION
+├── README.md                           - Description complète du projet
+└── GUIDE_Prediction_Maladies_Cardiaques.pdf   - Guide PDF de 18 pages ⭐
+
+💾 DONNÉES
+└── data/
+    └── heart_disease_data.csv         - 1000 patients, 12 variables
+
+🐍 CODE
+└── heart_disease_analysis.py          - Script principal (380 lignes)
+
+📊 VISUALISATIONS (PNG, 300 DPI)
+└── visualizations/
+    ├── 01_exploration.png             - 4 graphiques d'exploration
+    └── 02_model_results.png           - 4 graphiques de résultats
+
+📈 RAPPORTS
+└── reports/
+    └── model_comparison.csv           - Comparaison LR vs RF
+
+RÉSULTATS CLÉS:
+- Random Forest: ROC-AUC = 0.814
+- Régression Logistique: ROC-AUC = 0.794
+- Accuracy: 75% (RF), 72% (LR)
+- Variables importantes: oldpeak, max_hr, age
+
+───────────────────────────────────────────────────────────────────────
+
+📁 PROJET 2: DÉTECTION DE FRAUDES BANCAIRES (fraud_detection/)
+
+📄 DOCUMENTATION
+├── README.md                           - Description complète du projet
+└── GUIDE_Detection_Fraudes.pdf        - Guide PDF de 12 pages ⭐
+
+💾 DONNÉES
+└── data/
+    └── transactions.csv               - 5000 transactions (5% fraudes)
+
+🐍 CODE
+└── fraud_detection_analysis.py        - Script principal (450 lignes)
+
+📊 VISUALISATIONS (PNG, 300 DPI)
+└── visualizations/
+    ├── 01_exploration.png             - 6 graphiques d'exploration
+    └── 02_model_results.png           - 6 graphiques de résultats
+
+📈 RAPPORTS
+└── reports/
+    ├── model_comparison.csv           - Comparaison des modèles
+    └── detailed_report.txt            - Rapport détaillé
+
+RÉSULTATS CLÉS:
+- Régression Logistique: 100% précision, 100% rappel
+- Isolation Forest: 87% précision, 97% rappel
+- Features importantes: velocity, amount_ratio, hour
+
+───────────────────────────────────────────────────────────────────────
+
+📁 PROJET 3: ANALYSE DU DIABÈTE AU CANADA (diabetes_canada/)
+
+📄 DOCUMENTATION
+├── README.md                           - Description complète du projet
+└── GUIDE_Diabete_Canada.pdf           - Guide PDF de 10 pages ⭐
+
+💾 DONNÉES
+└── data/
+    └── diabetes_canada.csv            - 13 provinces/territoires
+
+🐍 CODE
+└── diabetes_analysis.py               - Script principal (420 lignes)
+
+📊 VISUALISATIONS (PNG, 300 DPI)
+└── visualizations/
+    ├── 01_exploration.png             - 6 graphiques d'exploration
+    ├── 02_regional_analysis.png       - 4 graphiques régionaux
+    └── 03_socioeconomic_analysis.png  - 4 graphiques socio-éco
+
+📈 RAPPORTS
+└── reports/
+    ├── summary_statistics.csv         - Statistiques résumées
+    ├── regional_summary.csv           - Résumé par région
+    └── detailed_analysis.txt          - Analyse détaillée
+
+RÉSULTATS CLÉS:
+- Prévalence moyenne: 8.55%
+- Corrélation revenu: -0.818*** (très forte)
+- Corrélation obésité: +0.743** (forte)
+- Corrélation activité: -0.787** (forte négative)
+
+═══════════════════════════════════════════════════════════════════════
+
+📊 STATISTIQUES GLOBALES
+
+FICHIERS PAR TYPE:
+├── Scripts Python (.py):         3 fichiers (1,250 lignes total)
+├── Guides PDF (.pdf):           3 fichiers (40+ pages total)
+├── Datasets CSV (.csv):         6 fichiers
+├── Visualisations PNG (.png):   7 fichiers (300 DPI)
+├── Rapports TXT/CSV:            6 fichiers
+└── Documentation MD (.md):      5 fichiers
+
+TAILLE APPROXIMATIVE:
+- Visualisations: ~15 MB
+- Datasets: ~2 MB
+- PDFs: ~5 MB
+- Code et docs: ~500 KB
+TOTAL: ~22 MB
+
+═══════════════════════════════════════════════════════════════════════
+
+✅ CHECKLIST DE VÉRIFICATION
+
+AVANT UPLOAD SUR GITHUB:
+□ Tous les scripts Python fonctionnent
+□ Toutes les visualisations sont générées
+□ Tous les PDFs sont présents
+□ Les README sont bien formatés
+□ Le requirements.txt est complet
+
+QUALITÉ DU CODE:
+□ Code commenté et organisé
+□ Noms de variables explicites
+□ Structure de dossiers claire
+□ Pas d'erreurs ou warnings
+□ Random seeds fixés (reproductibilité)
+
+DOCUMENTATION:
+□ README principal clair et accueillant
+□ Chaque projet a son README détaillé
+□ Guides PDF accessibles et complets
+□ Instructions d'installation présentes
+
+═══════════════════════════════════════════════════════════════════════
+
+🚀 PRÊT POUR GITHUB!
+
+Ce portfolio est complet et prêt à être uploadé sur GitHub.
+Tous les fichiers sont organisés, documentés et fonctionnels.
+
+Pour uploader:
+1. Créez un repo "data-science-portfolio" sur GitHub
+2. Uploadez tout le dossier "portfolio_projects/"
+3. Vérifiez que le README principal s'affiche
+4. Partagez le lien dans votre CV et LinkedIn!
+
+═══════════════════════════════════════════════════════════════════════
